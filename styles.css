@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  min-width: 100vw;
+  min-height: 100vh;
+  font-family: "Montserrat";
+}
+
+.container {
+  display: flex;
+  width: 400px;
+}
+
+.img-box {
+  width: 200px;
+  height: 300px;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 7px 0 0 7px;
+}
+
+.box2 {
+  width: 200px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 0px 7px 7px 0px;
+}
+
+header {
+  font-size: large;
+  color: hsl(228, 12%, 48%);
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: x-large;
+  font-family: "Fraunces";
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.writeup {
+  font-size: x-small;
+  font-family: "Montserrat";
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+}
+
+.price-row {
+  display: flex;
+}
+
+.new-price {
+  color: hsl(158, 36%, 37%);
+  margin-right: 15px;
+}
+
+.old-price {
+  font-size: x-small;
+  font-family: "Montserrat";
+  font-weight: 400;
+  margin-top: 10px;
+  text-decoration: line-through;
+}
+
+button {
+  border: 0;
+  padding: 8px;
+  width: 200px;
+  border-radius: 7px;
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  justify-content: center;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: x-small;
+}
+
+.button-box {
+  text-align: center;
+}
+
+.icon {
+  margin-right: 5px;
+  width: 12px;
+}
